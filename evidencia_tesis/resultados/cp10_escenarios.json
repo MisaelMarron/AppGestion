@@ -1,0 +1,1172 @@
+{
+  "escenarios": 40,
+  "fuente": "entradas generadas de prueba; sin datos de empresa",
+  "resultados": [
+    {
+      "id": "CP10-01",
+      "entradas": {
+        "id": "CP10-01",
+        "perfil": "constante",
+        "stock": 0,
+        "plazo": 1,
+        "cobertura": 7,
+        "moq": 5,
+        "multiplo": 4
+      },
+      "esperado": {
+        "seguridad": 0.0,
+        "rop": 5.0,
+        "objetivo": 40.0,
+        "cantidad": 40.0,
+        "dias_hasta_pedido": 0,
+        "utilizable": 0.0
+      },
+      "observado": {
+        "seguridad": 0.0,
+        "rop": 5.0,
+        "objetivo": 40.0,
+        "cantidad": 40.0,
+        "utilizable": 0.0,
+        "dias_hasta_pedido": 0
+      },
+      "estado": "satisfactorio"
+    },
+    {
+      "id": "CP10-02",
+      "entradas": {
+        "id": "CP10-02",
+        "perfil": "constante",
+        "stock": 0,
+        "plazo": 7,
+        "cobertura": 14,
+        "moq": 25,
+        "multiplo": 10
+      },
+      "esperado": {
+        "seguridad": 0.0,
+        "rop": 35.0,
+        "objetivo": 105.0,
+        "cantidad": 110.0,
+        "dias_hasta_pedido": 0,
+        "utilizable": 0.0
+      },
+      "observado": {
+        "seguridad": 0.0,
+        "rop": 35.0,
+        "objetivo": 105.0,
+        "cantidad": 110.0,
+        "utilizable": 0.0,
+        "dias_hasta_pedido": 0
+      },
+      "estado": "satisfactorio"
+    },
+    {
+      "id": "CP10-03",
+      "entradas": {
+        "id": "CP10-03",
+        "perfil": "constante",
+        "stock": 5,
+        "plazo": 1,
+        "cobertura": 7,
+        "moq": 5,
+        "multiplo": 4
+      },
+      "esperado": {
+        "seguridad": 0.0,
+        "rop": 5.0,
+        "objetivo": 40.0,
+        "cantidad": 36.0,
+        "dias_hasta_pedido": 0,
+        "utilizable": 5.0
+      },
+      "observado": {
+        "seguridad": 0.0,
+        "rop": 5.0,
+        "objetivo": 40.0,
+        "cantidad": 36.0,
+        "utilizable": 5.0,
+        "dias_hasta_pedido": 0
+      },
+      "estado": "satisfactorio"
+    },
+    {
+      "id": "CP10-04",
+      "entradas": {
+        "id": "CP10-04",
+        "perfil": "constante",
+        "stock": 5,
+        "plazo": 7,
+        "cobertura": 14,
+        "moq": 25,
+        "multiplo": 10
+      },
+      "esperado": {
+        "seguridad": 0.0,
+        "rop": 35.0,
+        "objetivo": 105.0,
+        "cantidad": 100.0,
+        "dias_hasta_pedido": 0,
+        "utilizable": 5.0
+      },
+      "observado": {
+        "seguridad": 0.0,
+        "rop": 35.0,
+        "objetivo": 105.0,
+        "cantidad": 100.0,
+        "utilizable": 5.0,
+        "dias_hasta_pedido": 0
+      },
+      "estado": "satisfactorio"
+    },
+    {
+      "id": "CP10-05",
+      "entradas": {
+        "id": "CP10-05",
+        "perfil": "constante",
+        "stock": 50,
+        "plazo": 1,
+        "cobertura": 7,
+        "moq": 5,
+        "multiplo": 4
+      },
+      "esperado": {
+        "seguridad": 0.0,
+        "rop": 5.0,
+        "objetivo": 40.0,
+        "cantidad": 0.0,
+        "dias_hasta_pedido": 8,
+        "utilizable": 50.0
+      },
+      "observado": {
+        "seguridad": 0.0,
+        "rop": 5.0,
+        "objetivo": 40.0,
+        "cantidad": 0.0,
+        "utilizable": 50.0,
+        "dias_hasta_pedido": 8
+      },
+      "estado": "satisfactorio"
+    },
+    {
+      "id": "CP10-06",
+      "entradas": {
+        "id": "CP10-06",
+        "perfil": "constante",
+        "stock": 50,
+        "plazo": 7,
+        "cobertura": 14,
+        "moq": 25,
+        "multiplo": 10
+      },
+      "esperado": {
+        "seguridad": 0.0,
+        "rop": 35.0,
+        "objetivo": 105.0,
+        "cantidad": 60.0,
+        "dias_hasta_pedido": 2,
+        "utilizable": 50.0
+      },
+      "observado": {
+        "seguridad": 0.0,
+        "rop": 35.0,
+        "objetivo": 105.0,
+        "cantidad": 60.0,
+        "utilizable": 50.0,
+        "dias_hasta_pedido": 2
+      },
+      "estado": "satisfactorio"
+    },
+    {
+      "id": "CP10-07",
+      "entradas": {
+        "id": "CP10-07",
+        "perfil": "constante",
+        "stock": 500,
+        "plazo": 1,
+        "cobertura": 7,
+        "moq": 5,
+        "multiplo": 4
+      },
+      "esperado": {
+        "seguridad": 0.0,
+        "rop": 5.0,
+        "objetivo": 40.0,
+        "cantidad": 0.0,
+        "dias_hasta_pedido": null,
+        "utilizable": 500.0
+      },
+      "observado": {
+        "seguridad": 0.0,
+        "rop": 5.0,
+        "objetivo": 40.0,
+        "cantidad": 0.0,
+        "utilizable": 500.0,
+        "dias_hasta_pedido": null
+      },
+      "estado": "satisfactorio"
+    },
+    {
+      "id": "CP10-08",
+      "entradas": {
+        "id": "CP10-08",
+        "perfil": "constante",
+        "stock": 500,
+        "plazo": 7,
+        "cobertura": 14,
+        "moq": 25,
+        "multiplo": 10
+      },
+      "esperado": {
+        "seguridad": 0.0,
+        "rop": 35.0,
+        "objetivo": 105.0,
+        "cantidad": 0.0,
+        "dias_hasta_pedido": null,
+        "utilizable": 500.0
+      },
+      "observado": {
+        "seguridad": 0.0,
+        "rop": 35.0,
+        "objetivo": 105.0,
+        "cantidad": 0.0,
+        "utilizable": 500.0,
+        "dias_hasta_pedido": null
+      },
+      "estado": "satisfactorio"
+    },
+    {
+      "id": "CP10-09",
+      "entradas": {
+        "id": "CP10-09",
+        "perfil": "semanal",
+        "stock": 0,
+        "plazo": 1,
+        "cobertura": 7,
+        "moq": 5,
+        "multiplo": 4
+      },
+      "esperado": {
+        "seguridad": 7.425423511472486,
+        "rop": 15.425423511472486,
+        "objetivo": 51.42542351147249,
+        "cantidad": 52.0,
+        "dias_hasta_pedido": 0,
+        "utilizable": 0.0
+      },
+      "observado": {
+        "seguridad": 7.425423511472486,
+        "rop": 15.425423511472486,
+        "objetivo": 51.42542351147249,
+        "cantidad": 52.0,
+        "utilizable": 0.0,
+        "dias_hasta_pedido": 0
+      },
+      "estado": "satisfactorio"
+    },
+    {
+      "id": "CP10-10",
+      "entradas": {
+        "id": "CP10-10",
+        "perfil": "semanal",
+        "stock": 0,
+        "plazo": 7,
+        "cobertura": 14,
+        "moq": 25,
+        "multiplo": 10
+      },
+      "esperado": {
+        "seguridad": 19.645823990688168,
+        "rop": 55.64582399068817,
+        "objetivo": 127.64582399068817,
+        "cantidad": 130.0,
+        "dias_hasta_pedido": 0,
+        "utilizable": 0.0
+      },
+      "observado": {
+        "seguridad": 19.645823990688168,
+        "rop": 55.64582399068817,
+        "objetivo": 127.64582399068817,
+        "cantidad": 130.0,
+        "utilizable": 0.0,
+        "dias_hasta_pedido": 0
+      },
+      "estado": "satisfactorio"
+    },
+    {
+      "id": "CP10-11",
+      "entradas": {
+        "id": "CP10-11",
+        "perfil": "semanal",
+        "stock": 5,
+        "plazo": 1,
+        "cobertura": 7,
+        "moq": 5,
+        "multiplo": 4
+      },
+      "esperado": {
+        "seguridad": 7.425423511472486,
+        "rop": 15.425423511472486,
+        "objetivo": 51.42542351147249,
+        "cantidad": 48.0,
+        "dias_hasta_pedido": 0,
+        "utilizable": 5.0
+      },
+      "observado": {
+        "seguridad": 7.425423511472486,
+        "rop": 15.425423511472486,
+        "objetivo": 51.42542351147249,
+        "cantidad": 48.0,
+        "utilizable": 5.0,
+        "dias_hasta_pedido": 0
+      },
+      "estado": "satisfactorio"
+    },
+    {
+      "id": "CP10-12",
+      "entradas": {
+        "id": "CP10-12",
+        "perfil": "semanal",
+        "stock": 5,
+        "plazo": 7,
+        "cobertura": 14,
+        "moq": 25,
+        "multiplo": 10
+      },
+      "esperado": {
+        "seguridad": 19.645823990688168,
+        "rop": 55.64582399068817,
+        "objetivo": 127.64582399068817,
+        "cantidad": 130.0,
+        "dias_hasta_pedido": 0,
+        "utilizable": 5.0
+      },
+      "observado": {
+        "seguridad": 19.645823990688168,
+        "rop": 55.64582399068817,
+        "objetivo": 127.64582399068817,
+        "cantidad": 130.0,
+        "utilizable": 5.0,
+        "dias_hasta_pedido": 0
+      },
+      "estado": "satisfactorio"
+    },
+    {
+      "id": "CP10-13",
+      "entradas": {
+        "id": "CP10-13",
+        "perfil": "semanal",
+        "stock": 50,
+        "plazo": 1,
+        "cobertura": 7,
+        "moq": 5,
+        "multiplo": 4
+      },
+      "esperado": {
+        "seguridad": 7.425423511472486,
+        "rop": 15.425423511472486,
+        "objetivo": 51.42542351147249,
+        "cantidad": 8.0,
+        "dias_hasta_pedido": 6,
+        "utilizable": 50.0
+      },
+      "observado": {
+        "seguridad": 7.425423511472486,
+        "rop": 15.425423511472486,
+        "objetivo": 51.42542351147249,
+        "cantidad": 8.0,
+        "utilizable": 50.0,
+        "dias_hasta_pedido": 6
+      },
+      "estado": "satisfactorio"
+    },
+    {
+      "id": "CP10-14",
+      "entradas": {
+        "id": "CP10-14",
+        "perfil": "semanal",
+        "stock": 50,
+        "plazo": 7,
+        "cobertura": 14,
+        "moq": 25,
+        "multiplo": 10
+      },
+      "esperado": {
+        "seguridad": 19.645823990688168,
+        "rop": 55.64582399068817,
+        "objetivo": 127.64582399068817,
+        "cantidad": 80.0,
+        "dias_hasta_pedido": 0,
+        "utilizable": 50.0
+      },
+      "observado": {
+        "seguridad": 19.645823990688168,
+        "rop": 55.64582399068817,
+        "objetivo": 127.64582399068817,
+        "cantidad": 80.0,
+        "utilizable": 50.0,
+        "dias_hasta_pedido": 0
+      },
+      "estado": "satisfactorio"
+    },
+    {
+      "id": "CP10-15",
+      "entradas": {
+        "id": "CP10-15",
+        "perfil": "semanal",
+        "stock": 500,
+        "plazo": 1,
+        "cobertura": 7,
+        "moq": 5,
+        "multiplo": 4
+      },
+      "esperado": {
+        "seguridad": 7.425423511472486,
+        "rop": 15.425423511472486,
+        "objetivo": 51.42542351147249,
+        "cantidad": 0.0,
+        "dias_hasta_pedido": null,
+        "utilizable": 500.0
+      },
+      "observado": {
+        "seguridad": 7.425423511472486,
+        "rop": 15.425423511472486,
+        "objetivo": 51.42542351147249,
+        "cantidad": 0.0,
+        "utilizable": 500.0,
+        "dias_hasta_pedido": null
+      },
+      "estado": "satisfactorio"
+    },
+    {
+      "id": "CP10-16",
+      "entradas": {
+        "id": "CP10-16",
+        "perfil": "semanal",
+        "stock": 500,
+        "plazo": 7,
+        "cobertura": 14,
+        "moq": 25,
+        "multiplo": 10
+      },
+      "esperado": {
+        "seguridad": 19.645823990688168,
+        "rop": 55.64582399068817,
+        "objetivo": 127.64582399068817,
+        "cantidad": 0.0,
+        "dias_hasta_pedido": null,
+        "utilizable": 500.0
+      },
+      "observado": {
+        "seguridad": 19.645823990688168,
+        "rop": 55.64582399068817,
+        "objetivo": 127.64582399068817,
+        "cantidad": 0.0,
+        "utilizable": 500.0,
+        "dias_hasta_pedido": null
+      },
+      "estado": "satisfactorio"
+    },
+    {
+      "id": "CP10-17",
+      "entradas": {
+        "id": "CP10-17",
+        "perfil": "creciente",
+        "stock": 0,
+        "plazo": 1,
+        "cobertura": 7,
+        "moq": 5,
+        "multiplo": 4
+      },
+      "esperado": {
+        "seguridad": 5.199350833001224,
+        "rop": 18.149350833001225,
+        "objetivo": 109.63935083300123,
+        "cantidad": 112.0,
+        "dias_hasta_pedido": 0,
+        "utilizable": 0.0
+      },
+      "observado": {
+        "seguridad": 5.199350833001224,
+        "rop": 18.149350833001225,
+        "objetivo": 109.63935083300123,
+        "cantidad": 112.0,
+        "utilizable": 0.0,
+        "dias_hasta_pedido": 0
+      },
+      "estado": "satisfactorio"
+    },
+    {
+      "id": "CP10-18",
+      "entradas": {
+        "id": "CP10-18",
+        "perfil": "creciente",
+        "stock": 0,
+        "plazo": 7,
+        "cobertura": 14,
+        "moq": 25,
+        "multiplo": 10
+      },
+      "esperado": {
+        "seguridad": 13.756189283097761,
+        "rop": 105.03618928309776,
+        "objetivo": 292.00618928309774,
+        "cantidad": 300.0,
+        "dias_hasta_pedido": 0,
+        "utilizable": 0.0
+      },
+      "observado": {
+        "seguridad": 13.756189283097761,
+        "rop": 105.03618928309776,
+        "objetivo": 292.00618928309774,
+        "cantidad": 300.0,
+        "utilizable": 0.0,
+        "dias_hasta_pedido": 0
+      },
+      "estado": "satisfactorio"
+    },
+    {
+      "id": "CP10-19",
+      "entradas": {
+        "id": "CP10-19",
+        "perfil": "creciente",
+        "stock": 5,
+        "plazo": 1,
+        "cobertura": 7,
+        "moq": 5,
+        "multiplo": 4
+      },
+      "esperado": {
+        "seguridad": 5.199350833001224,
+        "rop": 18.149350833001225,
+        "objetivo": 109.63935083300123,
+        "cantidad": 108.0,
+        "dias_hasta_pedido": 0,
+        "utilizable": 5.0
+      },
+      "observado": {
+        "seguridad": 5.199350833001224,
+        "rop": 18.149350833001225,
+        "objetivo": 109.63935083300123,
+        "cantidad": 108.0,
+        "utilizable": 5.0,
+        "dias_hasta_pedido": 0
+      },
+      "estado": "satisfactorio"
+    },
+    {
+      "id": "CP10-20",
+      "entradas": {
+        "id": "CP10-20",
+        "perfil": "creciente",
+        "stock": 5,
+        "plazo": 7,
+        "cobertura": 14,
+        "moq": 25,
+        "multiplo": 10
+      },
+      "esperado": {
+        "seguridad": 13.756189283097761,
+        "rop": 105.03618928309776,
+        "objetivo": 292.00618928309774,
+        "cantidad": 290.0,
+        "dias_hasta_pedido": 0,
+        "utilizable": 5.0
+      },
+      "observado": {
+        "seguridad": 13.756189283097761,
+        "rop": 105.03618928309776,
+        "objetivo": 292.00618928309774,
+        "cantidad": 290.0,
+        "utilizable": 5.0,
+        "dias_hasta_pedido": 0
+      },
+      "estado": "satisfactorio"
+    },
+    {
+      "id": "CP10-21",
+      "entradas": {
+        "id": "CP10-21",
+        "perfil": "creciente",
+        "stock": 50,
+        "plazo": 1,
+        "cobertura": 7,
+        "moq": 5,
+        "multiplo": 4
+      },
+      "esperado": {
+        "seguridad": 5.199350833001224,
+        "rop": 18.149350833001225,
+        "objetivo": 109.63935083300123,
+        "cantidad": 60.0,
+        "dias_hasta_pedido": 2,
+        "utilizable": 50.0
+      },
+      "observado": {
+        "seguridad": 5.199350833001224,
+        "rop": 18.149350833001225,
+        "objetivo": 109.63935083300123,
+        "cantidad": 60.0,
+        "utilizable": 50.0,
+        "dias_hasta_pedido": 2
+      },
+      "estado": "satisfactorio"
+    },
+    {
+      "id": "CP10-22",
+      "entradas": {
+        "id": "CP10-22",
+        "perfil": "creciente",
+        "stock": 50,
+        "plazo": 7,
+        "cobertura": 14,
+        "moq": 25,
+        "multiplo": 10
+      },
+      "esperado": {
+        "seguridad": 13.756189283097761,
+        "rop": 105.03618928309776,
+        "objetivo": 292.00618928309774,
+        "cantidad": 250.0,
+        "dias_hasta_pedido": 0,
+        "utilizable": 50.0
+      },
+      "observado": {
+        "seguridad": 13.756189283097761,
+        "rop": 105.03618928309776,
+        "objetivo": 292.00618928309774,
+        "cantidad": 250.0,
+        "utilizable": 50.0,
+        "dias_hasta_pedido": 0
+      },
+      "estado": "satisfactorio"
+    },
+    {
+      "id": "CP10-23",
+      "entradas": {
+        "id": "CP10-23",
+        "perfil": "creciente",
+        "stock": 500,
+        "plazo": 1,
+        "cobertura": 7,
+        "moq": 5,
+        "multiplo": 4
+      },
+      "esperado": {
+        "seguridad": 5.199350833001224,
+        "rop": 18.149350833001225,
+        "objetivo": 109.63935083300123,
+        "cantidad": 0.0,
+        "dias_hasta_pedido": 35,
+        "utilizable": 500.0
+      },
+      "observado": {
+        "seguridad": 5.199350833001224,
+        "rop": 18.149350833001225,
+        "objetivo": 109.63935083300123,
+        "cantidad": 0.0,
+        "utilizable": 500.0,
+        "dias_hasta_pedido": 35
+      },
+      "estado": "satisfactorio"
+    },
+    {
+      "id": "CP10-24",
+      "entradas": {
+        "id": "CP10-24",
+        "perfil": "creciente",
+        "stock": 500,
+        "plazo": 7,
+        "cobertura": 14,
+        "moq": 25,
+        "multiplo": 10
+      },
+      "esperado": {
+        "seguridad": 13.756189283097761,
+        "rop": 105.03618928309776,
+        "objetivo": 292.00618928309774,
+        "cantidad": 0.0,
+        "dias_hasta_pedido": 29,
+        "utilizable": 500.0
+      },
+      "observado": {
+        "seguridad": 13.756189283097761,
+        "rop": 105.03618928309776,
+        "objetivo": 292.00618928309774,
+        "cantidad": 0.0,
+        "utilizable": 500.0,
+        "dias_hasta_pedido": 29
+      },
+      "estado": "satisfactorio"
+    },
+    {
+      "id": "CP10-25",
+      "entradas": {
+        "id": "CP10-25",
+        "perfil": "intermitente",
+        "stock": 0,
+        "plazo": 1,
+        "cobertura": 7,
+        "moq": 5,
+        "multiplo": 4
+      },
+      "esperado": {
+        "seguridad": 13.158829015611772,
+        "rop": 33.15882901561177,
+        "objetivo": 53.15882901561177,
+        "cantidad": 56.0,
+        "dias_hasta_pedido": 0,
+        "utilizable": 0.0
+      },
+      "observado": {
+        "seguridad": 13.158829015611772,
+        "rop": 33.15882901561177,
+        "objetivo": 53.15882901561177,
+        "cantidad": 56.0,
+        "utilizable": 0.0,
+        "dias_hasta_pedido": 0
+      },
+      "estado": "satisfactorio"
+    },
+    {
+      "id": "CP10-26",
+      "entradas": {
+        "id": "CP10-26",
+        "perfil": "intermitente",
+        "stock": 0,
+        "plazo": 7,
+        "cobertura": 14,
+        "moq": 25,
+        "multiplo": 10
+      },
+      "esperado": {
+        "seguridad": 34.814989120129624,
+        "rop": 74.81498912012962,
+        "objetivo": 134.8149891201296,
+        "cantidad": 140.0,
+        "dias_hasta_pedido": 0,
+        "utilizable": 0.0
+      },
+      "observado": {
+        "seguridad": 34.814989120129624,
+        "rop": 74.81498912012962,
+        "objetivo": 134.8149891201296,
+        "cantidad": 140.0,
+        "utilizable": 0.0,
+        "dias_hasta_pedido": 0
+      },
+      "estado": "satisfactorio"
+    },
+    {
+      "id": "CP10-27",
+      "entradas": {
+        "id": "CP10-27",
+        "perfil": "intermitente",
+        "stock": 5,
+        "plazo": 1,
+        "cobertura": 7,
+        "moq": 5,
+        "multiplo": 4
+      },
+      "esperado": {
+        "seguridad": 13.158829015611772,
+        "rop": 33.15882901561177,
+        "objetivo": 53.15882901561177,
+        "cantidad": 52.0,
+        "dias_hasta_pedido": 0,
+        "utilizable": 5.0
+      },
+      "observado": {
+        "seguridad": 13.158829015611772,
+        "rop": 33.15882901561177,
+        "objetivo": 53.15882901561177,
+        "cantidad": 52.0,
+        "utilizable": 5.0,
+        "dias_hasta_pedido": 0
+      },
+      "estado": "satisfactorio"
+    },
+    {
+      "id": "CP10-28",
+      "entradas": {
+        "id": "CP10-28",
+        "perfil": "intermitente",
+        "stock": 5,
+        "plazo": 7,
+        "cobertura": 14,
+        "moq": 25,
+        "multiplo": 10
+      },
+      "esperado": {
+        "seguridad": 34.814989120129624,
+        "rop": 74.81498912012962,
+        "objetivo": 134.8149891201296,
+        "cantidad": 130.0,
+        "dias_hasta_pedido": 0,
+        "utilizable": 5.0
+      },
+      "observado": {
+        "seguridad": 34.814989120129624,
+        "rop": 74.81498912012962,
+        "objetivo": 134.8149891201296,
+        "cantidad": 130.0,
+        "utilizable": 5.0,
+        "dias_hasta_pedido": 0
+      },
+      "estado": "satisfactorio"
+    },
+    {
+      "id": "CP10-29",
+      "entradas": {
+        "id": "CP10-29",
+        "perfil": "intermitente",
+        "stock": 50,
+        "plazo": 1,
+        "cobertura": 7,
+        "moq": 5,
+        "multiplo": 4
+      },
+      "esperado": {
+        "seguridad": 13.158829015611772,
+        "rop": 33.15882901561177,
+        "objetivo": 53.15882901561177,
+        "cantidad": 8.0,
+        "dias_hasta_pedido": 0,
+        "utilizable": 50.0
+      },
+      "observado": {
+        "seguridad": 13.158829015611772,
+        "rop": 33.15882901561177,
+        "objetivo": 53.15882901561177,
+        "cantidad": 8.0,
+        "utilizable": 50.0,
+        "dias_hasta_pedido": 0
+      },
+      "estado": "satisfactorio"
+    },
+    {
+      "id": "CP10-30",
+      "entradas": {
+        "id": "CP10-30",
+        "perfil": "intermitente",
+        "stock": 50,
+        "plazo": 7,
+        "cobertura": 14,
+        "moq": 25,
+        "multiplo": 10
+      },
+      "esperado": {
+        "seguridad": 34.814989120129624,
+        "rop": 74.81498912012962,
+        "objetivo": 134.8149891201296,
+        "cantidad": 90.0,
+        "dias_hasta_pedido": 0,
+        "utilizable": 50.0
+      },
+      "observado": {
+        "seguridad": 34.814989120129624,
+        "rop": 74.81498912012962,
+        "objetivo": 134.8149891201296,
+        "cantidad": 90.0,
+        "utilizable": 50.0,
+        "dias_hasta_pedido": 0
+      },
+      "estado": "satisfactorio"
+    },
+    {
+      "id": "CP10-31",
+      "entradas": {
+        "id": "CP10-31",
+        "perfil": "intermitente",
+        "stock": 500,
+        "plazo": 1,
+        "cobertura": 7,
+        "moq": 5,
+        "multiplo": 4
+      },
+      "esperado": {
+        "seguridad": 13.158829015611772,
+        "rop": 33.15882901561177,
+        "objetivo": 53.15882901561177,
+        "cantidad": 0.0,
+        "dias_hasta_pedido": null,
+        "utilizable": 500.0
+      },
+      "observado": {
+        "seguridad": 13.158829015611772,
+        "rop": 33.15882901561177,
+        "objetivo": 53.15882901561177,
+        "cantidad": 0.0,
+        "utilizable": 500.0,
+        "dias_hasta_pedido": null
+      },
+      "estado": "satisfactorio"
+    },
+    {
+      "id": "CP10-32",
+      "entradas": {
+        "id": "CP10-32",
+        "perfil": "intermitente",
+        "stock": 500,
+        "plazo": 7,
+        "cobertura": 14,
+        "moq": 25,
+        "multiplo": 10
+      },
+      "esperado": {
+        "seguridad": 34.814989120129624,
+        "rop": 74.81498912012962,
+        "objetivo": 134.8149891201296,
+        "cantidad": 0.0,
+        "dias_hasta_pedido": null,
+        "utilizable": 500.0
+      },
+      "observado": {
+        "seguridad": 34.814989120129624,
+        "rop": 74.81498912012962,
+        "objetivo": 134.8149891201296,
+        "cantidad": 0.0,
+        "utilizable": 500.0,
+        "dias_hasta_pedido": null
+      },
+      "estado": "satisfactorio"
+    },
+    {
+      "id": "CP10-33",
+      "entradas": {
+        "id": "CP10-33",
+        "perfil": "semanal",
+        "stock": 50,
+        "plazo": 3,
+        "cobertura": 7,
+        "moq": 5,
+        "multiplo": 4,
+        "variante": "sin_demanda"
+      },
+      "esperado": {
+        "seguridad": 0.0,
+        "rop": 0.0,
+        "objetivo": 0.0,
+        "cantidad": 0.0,
+        "dias_hasta_pedido": null,
+        "utilizable": 50.0
+      },
+      "observado": {
+        "seguridad": 0.0,
+        "rop": 0.0,
+        "objetivo": 0.0,
+        "cantidad": 0.0,
+        "utilizable": 50.0,
+        "dias_hasta_pedido": null
+      },
+      "estado": "satisfactorio"
+    },
+    {
+      "id": "CP10-34",
+      "entradas": {
+        "id": "CP10-34",
+        "perfil": "semanal",
+        "stock": 50,
+        "plazo": 3,
+        "cobertura": 7,
+        "moq": 5,
+        "multiplo": 4,
+        "reserva": 20
+      },
+      "esperado": {
+        "seguridad": 12.861210789586847,
+        "rop": 32.86121078958685,
+        "objetivo": 68.86121078958685,
+        "cantidad": 40.0,
+        "dias_hasta_pedido": 0,
+        "utilizable": 30.0
+      },
+      "observado": {
+        "seguridad": 12.861210789586847,
+        "rop": 32.86121078958685,
+        "objetivo": 68.86121078958685,
+        "cantidad": 40.0,
+        "utilizable": 30.0,
+        "dias_hasta_pedido": 0
+      },
+      "estado": "satisfactorio"
+    },
+    {
+      "id": "CP10-35",
+      "entradas": {
+        "id": "CP10-35",
+        "perfil": "semanal",
+        "stock": 50,
+        "plazo": 3,
+        "cobertura": 7,
+        "moq": 5,
+        "multiplo": 4,
+        "vencido": 15
+      },
+      "esperado": {
+        "seguridad": 12.861210789586847,
+        "rop": 32.86121078958685,
+        "objetivo": 68.86121078958685,
+        "cantidad": 36.0,
+        "dias_hasta_pedido": 0,
+        "utilizable": 35.0
+      },
+      "observado": {
+        "seguridad": 12.861210789586847,
+        "rop": 32.86121078958685,
+        "objetivo": 68.86121078958685,
+        "cantidad": 36.0,
+        "utilizable": 35.0,
+        "dias_hasta_pedido": 0
+      },
+      "estado": "satisfactorio"
+    },
+    {
+      "id": "CP10-36",
+      "entradas": {
+        "id": "CP10-36",
+        "perfil": "semanal",
+        "stock": 50,
+        "plazo": 3,
+        "cobertura": 7,
+        "moq": 5,
+        "multiplo": 4,
+        "entrada": 30,
+        "llegada": 1
+      },
+      "esperado": {
+        "seguridad": 12.861210789586847,
+        "rop": 32.86121078958685,
+        "objetivo": 68.86121078958685,
+        "cantidad": 0.0,
+        "dias_hasta_pedido": 9,
+        "utilizable": 50.0
+      },
+      "observado": {
+        "seguridad": 12.861210789586847,
+        "rop": 32.86121078958685,
+        "objetivo": 68.86121078958685,
+        "cantidad": 0.0,
+        "utilizable": 50.0,
+        "dias_hasta_pedido": 9
+      },
+      "estado": "satisfactorio"
+    },
+    {
+      "id": "CP10-37",
+      "entradas": {
+        "id": "CP10-37",
+        "perfil": "semanal",
+        "stock": 50,
+        "plazo": 3,
+        "cobertura": 7,
+        "moq": 5,
+        "multiplo": 4,
+        "entrada": 30,
+        "llegada": 30
+      },
+      "esperado": {
+        "seguridad": 12.861210789586847,
+        "rop": 32.86121078958685,
+        "objetivo": 68.86121078958685,
+        "cantidad": 20.0,
+        "dias_hasta_pedido": 2,
+        "utilizable": 50.0
+      },
+      "observado": {
+        "seguridad": 12.861210789586847,
+        "rop": 32.86121078958685,
+        "objetivo": 68.86121078958685,
+        "cantidad": 20.0,
+        "utilizable": 50.0,
+        "dias_hasta_pedido": 2
+      },
+      "estado": "satisfactorio"
+    },
+    {
+      "id": "CP10-38",
+      "entradas": {
+        "id": "CP10-38",
+        "perfil": "semanal",
+        "stock": 50,
+        "plazo": 3,
+        "cobertura": 7,
+        "moq": 5,
+        "multiplo": 4,
+        "entrada": 30,
+        "llegada": -1
+      },
+      "esperado": {
+        "seguridad": 12.861210789586847,
+        "rop": 32.86121078958685,
+        "objetivo": 68.86121078958685,
+        "cantidad": 20.0,
+        "dias_hasta_pedido": 2,
+        "utilizable": 50.0
+      },
+      "observado": {
+        "seguridad": 12.861210789586847,
+        "rop": 32.86121078958685,
+        "objetivo": 68.86121078958685,
+        "cantidad": 20.0,
+        "utilizable": 50.0,
+        "dias_hasta_pedido": 2
+      },
+      "estado": "satisfactorio"
+    },
+    {
+      "id": "CP10-39",
+      "entradas": {
+        "id": "CP10-39",
+        "perfil": "semanal",
+        "stock": 50,
+        "plazo": 3,
+        "cobertura": 7,
+        "moq": 5,
+        "multiplo": 4,
+        "entrada": 30,
+        "llegada": 10
+      },
+      "esperado": {
+        "seguridad": 12.861210789586847,
+        "rop": 32.86121078958685,
+        "objetivo": 68.86121078958685,
+        "cantidad": 20.0,
+        "dias_hasta_pedido": 2,
+        "utilizable": 50.0
+      },
+      "observado": {
+        "seguridad": 12.861210789586847,
+        "rop": 32.86121078958685,
+        "objetivo": 68.86121078958685,
+        "cantidad": 20.0,
+        "utilizable": 50.0,
+        "dias_hasta_pedido": 2
+      },
+      "estado": "satisfactorio"
+    },
+    {
+      "id": "CP10-40",
+      "entradas": {
+        "id": "CP10-40",
+        "perfil": "semanal",
+        "stock": 50,
+        "plazo": 3,
+        "cobertura": 7,
+        "moq": 5,
+        "multiplo": 4,
+        "variante": "horizonte_insuficiente"
+      },
+      "esperado": {
+        "cantidad": 0.0,
+        "dias_hasta_pedido": null,
+        "sin_horizonte": true
+      },
+      "observado": {
+        "cantidad": 0.0,
+        "dias_hasta_pedido": null,
+        "sin_horizonte": true
+      },
+      "estado": "satisfactorio"
+    }
+  ]
+}

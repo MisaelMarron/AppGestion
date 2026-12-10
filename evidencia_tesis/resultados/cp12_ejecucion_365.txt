@@ -1,0 +1,66 @@
+INS0001: corte 40 %, 73 días externos, Random Forest
+INS0001: corte 60 %, 73 días externos, SARIMA
+INS0001: corte 80 %, 73 días externos, Random Forest
+INS0002: corte 40 %, 73 días externos, Holt-Winters
+INS0002: corte 60 %, 73 días externos, SARIMA
+INS0002: corte 80 %, 73 días externos, SARIMA
+INS0003: corte 40 %, 73 días externos, Random Forest
+INS0003: corte 60 %, 73 días externos, Random Forest
+INS0003: corte 80 %, 73 días externos, SARIMA
+INS0004: corte 40 %, 73 días externos, Random Forest
+INS0004: corte 60 %, 73 días externos, Random Forest
+INS0004: corte 80 %, 73 días externos, Holt-Winters
+INS0005: corte 40 %, 73 días externos, Random Forest
+INS0005: corte 60 %, 73 días externos, SARIMA
+INS0005: corte 80 %, 73 días externos, Random Forest
+INS0006: corte 40 %, 73 días externos, Random Forest
+INS0006: corte 60 %, 73 días externos, Random Forest
+INS0006: corte 80 %, 73 días externos, Holt-Winters
+INS0007: corte 40 %, 73 días externos, SARIMA
+INS0007: corte 60 %, 73 días externos, SARIMA
+INS0007: corte 80 %, 73 días externos, Random Forest
+INS0008: corte 40 %, 72 días externos, SARIMA
+INS0008: corte 60 %, 73 días externos, Random Forest
+INS0008: corte 80 %, 73 días externos, SARIMA
+INS0009: corte 40 %, 73 días externos, SARIMA
+INS0009: corte 60 %, 73 días externos, Random Forest
+INS0009: corte 80 %, 73 días externos, SARIMA
+INS0010: corte 40 %, 73 días externos, Random Forest
+INS0010: corte 60 %, 73 días externos, Random Forest
+INS0010: corte 80 %, 73 días externos, Holt-Winters
+INS0011: corte 40 %, 41 días externos, Holt-Winters
+INS0011: corte 60 %, 42 días externos, Promedio móvil
+INS0011: corte 80 %, 42 días externos, SARIMA
+INS0012: corte 40 %, 42 días externos, Holt-Winters
+INS0012: corte 60 %, 42 días externos, SARIMA
+INS0012: corte 80 %, 42 días externos, SARIMA
+INS0013: corte 40 %, 43 días externos, Promedio móvil
+INS0013: corte 60 %, 43 días externos, SARIMA
+INS0013: corte 80 %, 43 días externos, SARIMA
+{
+  "comparaciones": 13,
+  "insumos": 13,
+  "dias_prueba_por_insumo": [
+    42,
+    43,
+    73
+  ],
+  "sistema_dias_quiebre": 3,
+  "promedio_movil_dias_quiebre": 3,
+  "sistema_costo_simulado": 10999.124728714285,
+  "promedio_movil_costo_simulado": 10956.684728714286,
+  "sistema_faltante": 1.4979071428571433,
+  "promedio_movil_faltante": 1.4979071428571433,
+  "sistema_compras": 1455.0,
+  "promedio_movil_compras": 1437.0,
+  "sistema_ordenes": 468,
+  "promedio_movil_ordenes": 435,
+  "sistema_nivel_atencion_pct": 99.31484641402771,
+  "promedio_movil_nivel_atencion_pct": 99.31484641402771,
+  "sistema_inventario_medio": 33.66121162166388,
+  "promedio_movil_inventario_medio": 32.035132062484614,
+  "reduccion_costo_pct": -0.38734344421516287,
+  "costo_menor": 5,
+  "costo_mayor": 8,
+  "costo_igual": 0
+}

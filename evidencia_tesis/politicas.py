@@ -10,7 +10,7 @@ from inventario.procurement import redondear_compra
 
 def simular(demanda, pronostico, *, plazo, cobertura, inventario_inicial,
             precio, moq=0, multiplo=1, costo_pedido=0,
-            costo_mantenimiento=0.02, costo_faltante=5):
+            costo_mantenimiento=0.02, costo_faltante=5, stock_seguridad=0):
     """Evalúa una política objetivo S con pronóstico fijado antes del tramo de prueba."""
     if plazo < 1 or cobertura < 1 or len(pronostico) < len(demanda) + plazo + cobertura:
         raise ValueError('La proyección debe cubrir prueba, entrega y cobertura.')
@@ -35,7 +35,7 @@ def simular(demanda, pronostico, *, plazo, cobertura, inventario_inicial,
         dias_quiebre += int(vendido < real)
         stock -= vendido
         inventarios.append(stock)
-        objetivo = sum((Decimal(str(x)) for x in pronostico[dia + 1:dia + 1 + plazo + cobertura]), Decimal(0))
+        objetivo = sum((Decimal(str(x)) for x in pronostico[dia + 1:dia + 1 + plazo + cobertura]), Decimal(0)) + Decimal(str(stock_seguridad))
         posicion = stock + sum((cantidad for _, cantidad in pendientes), Decimal(0))
         cantidad = redondear_compra(objetivo - posicion, Decimal(str(moq)), Decimal(str(multiplo)))
         if cantidad > 0:

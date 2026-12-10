@@ -1,6 +1,5 @@
 Creating test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')...
-
-Found 41 test(s).
+Found 85 test(s).
 Operations to perform:
   Synchronize unmigrated apps: evidencia_tesis, messages, staticfiles
   Apply all migrations: accounts, admin, auth, contenttypes, inventario, produccion, sessions
@@ -68,6 +67,86 @@ test_cp08_panel_cuenta_registros_y_operador_no_entrena (evidencia_tesis.test_cas
 test_cp10_reposicion_manual_ss_rop_objetivo_y_fecha (evidencia_tesis.test_casos_integrales.FlujosIntegralesTest.test_cp10_reposicion_manual_ss_rop_objetivo_y_fecha) ... ok
 test_cp11_cierre_administrativo_invalida_sesion (evidencia_tesis.test_casos_integrales.FlujosIntegralesTest.test_cp11_cierre_administrativo_invalida_sesion) ... ok
 test_cp11_operador_no_cierra_sesion_ajena (evidencia_tesis.test_casos_integrales.FlujosIntegralesTest.test_cp11_operador_no_cierra_sesion_ajena) ... ok
+test_CP10_01 (evidencia_tesis.test_cp10_escenarios.ReposicionEscenariosTest.test_CP10_01)
+CP10-01: {'id': 'CP10-01', 'perfil': 'constante', 'stock': 0, 'plazo': 1, 'cobertura': 7, 'moq': 5, 'multiplo': 4} ... ok
+test_CP10_02 (evidencia_tesis.test_cp10_escenarios.ReposicionEscenariosTest.test_CP10_02)
+CP10-02: {'id': 'CP10-02', 'perfil': 'constante', 'stock': 0, 'plazo': 7, 'cobertura': 14, 'moq': 25, 'multiplo': 10} ... ok
+test_CP10_03 (evidencia_tesis.test_cp10_escenarios.ReposicionEscenariosTest.test_CP10_03)
+CP10-03: {'id': 'CP10-03', 'perfil': 'constante', 'stock': 5, 'plazo': 1, 'cobertura': 7, 'moq': 5, 'multiplo': 4} ... ok
+test_CP10_04 (evidencia_tesis.test_cp10_escenarios.ReposicionEscenariosTest.test_CP10_04)
+CP10-04: {'id': 'CP10-04', 'perfil': 'constante', 'stock': 5, 'plazo': 7, 'cobertura': 14, 'moq': 25, 'multiplo': 10} ... ok
+test_CP10_05 (evidencia_tesis.test_cp10_escenarios.ReposicionEscenariosTest.test_CP10_05)
+CP10-05: {'id': 'CP10-05', 'perfil': 'constante', 'stock': 50, 'plazo': 1, 'cobertura': 7, 'moq': 5, 'multiplo': 4} ... ok
+test_CP10_06 (evidencia_tesis.test_cp10_escenarios.ReposicionEscenariosTest.test_CP10_06)
+CP10-06: {'id': 'CP10-06', 'perfil': 'constante', 'stock': 50, 'plazo': 7, 'cobertura': 14, 'moq': 25, 'multiplo': 10} ... ok
+test_CP10_07 (evidencia_tesis.test_cp10_escenarios.ReposicionEscenariosTest.test_CP10_07)
+CP10-07: {'id': 'CP10-07', 'perfil': 'constante', 'stock': 500, 'plazo': 1, 'cobertura': 7, 'moq': 5, 'multiplo': 4} ... ok
+test_CP10_08 (evidencia_tesis.test_cp10_escenarios.ReposicionEscenariosTest.test_CP10_08)
+CP10-08: {'id': 'CP10-08', 'perfil': 'constante', 'stock': 500, 'plazo': 7, 'cobertura': 14, 'moq': 25, 'multiplo': 10} ... ok
+test_CP10_09 (evidencia_tesis.test_cp10_escenarios.ReposicionEscenariosTest.test_CP10_09)
+CP10-09: {'id': 'CP10-09', 'perfil': 'semanal', 'stock': 0, 'plazo': 1, 'cobertura': 7, 'moq': 5, 'multiplo': 4} ... ok
+test_CP10_10 (evidencia_tesis.test_cp10_escenarios.ReposicionEscenariosTest.test_CP10_10)
+CP10-10: {'id': 'CP10-10', 'perfil': 'semanal', 'stock': 0, 'plazo': 7, 'cobertura': 14, 'moq': 25, 'multiplo': 10} ... ok
+test_CP10_11 (evidencia_tesis.test_cp10_escenarios.ReposicionEscenariosTest.test_CP10_11)
+CP10-11: {'id': 'CP10-11', 'perfil': 'semanal', 'stock': 5, 'plazo': 1, 'cobertura': 7, 'moq': 5, 'multiplo': 4} ... ok
+test_CP10_12 (evidencia_tesis.test_cp10_escenarios.ReposicionEscenariosTest.test_CP10_12)
+CP10-12: {'id': 'CP10-12', 'perfil': 'semanal', 'stock': 5, 'plazo': 7, 'cobertura': 14, 'moq': 25, 'multiplo': 10} ... ok
+test_CP10_13 (evidencia_tesis.test_cp10_escenarios.ReposicionEscenariosTest.test_CP10_13)
+CP10-13: {'id': 'CP10-13', 'perfil': 'semanal', 'stock': 50, 'plazo': 1, 'cobertura': 7, 'moq': 5, 'multiplo': 4} ... ok
+test_CP10_14 (evidencia_tesis.test_cp10_escenarios.ReposicionEscenariosTest.test_CP10_14)
+CP10-14: {'id': 'CP10-14', 'perfil': 'semanal', 'stock': 50, 'plazo': 7, 'cobertura': 14, 'moq': 25, 'multiplo': 10} ... ok
+test_CP10_15 (evidencia_tesis.test_cp10_escenarios.ReposicionEscenariosTest.test_CP10_15)
+CP10-15: {'id': 'CP10-15', 'perfil': 'semanal', 'stock': 500, 'plazo': 1, 'cobertura': 7, 'moq': 5, 'multiplo': 4} ... ok
+test_CP10_16 (evidencia_tesis.test_cp10_escenarios.ReposicionEscenariosTest.test_CP10_16)
+CP10-16: {'id': 'CP10-16', 'perfil': 'semanal', 'stock': 500, 'plazo': 7, 'cobertura': 14, 'moq': 25, 'multiplo': 10} ... ok
+test_CP10_17 (evidencia_tesis.test_cp10_escenarios.ReposicionEscenariosTest.test_CP10_17)
+CP10-17: {'id': 'CP10-17', 'perfil': 'creciente', 'stock': 0, 'plazo': 1, 'cobertura': 7, 'moq': 5, 'multiplo': 4} ... ok
+test_CP10_18 (evidencia_tesis.test_cp10_escenarios.ReposicionEscenariosTest.test_CP10_18)
+CP10-18: {'id': 'CP10-18', 'perfil': 'creciente', 'stock': 0, 'plazo': 7, 'cobertura': 14, 'moq': 25, 'multiplo': 10} ... ok
+test_CP10_19 (evidencia_tesis.test_cp10_escenarios.ReposicionEscenariosTest.test_CP10_19)
+CP10-19: {'id': 'CP10-19', 'perfil': 'creciente', 'stock': 5, 'plazo': 1, 'cobertura': 7, 'moq': 5, 'multiplo': 4} ... ok
+test_CP10_20 (evidencia_tesis.test_cp10_escenarios.ReposicionEscenariosTest.test_CP10_20)
+CP10-20: {'id': 'CP10-20', 'perfil': 'creciente', 'stock': 5, 'plazo': 7, 'cobertura': 14, 'moq': 25, 'multiplo': 10} ... ok
+test_CP10_21 (evidencia_tesis.test_cp10_escenarios.ReposicionEscenariosTest.test_CP10_21)
+CP10-21: {'id': 'CP10-21', 'perfil': 'creciente', 'stock': 50, 'plazo': 1, 'cobertura': 7, 'moq': 5, 'multiplo': 4} ... ok
+test_CP10_22 (evidencia_tesis.test_cp10_escenarios.ReposicionEscenariosTest.test_CP10_22)
+CP10-22: {'id': 'CP10-22', 'perfil': 'creciente', 'stock': 50, 'plazo': 7, 'cobertura': 14, 'moq': 25, 'multiplo': 10} ... ok
+test_CP10_23 (evidencia_tesis.test_cp10_escenarios.ReposicionEscenariosTest.test_CP10_23)
+CP10-23: {'id': 'CP10-23', 'perfil': 'creciente', 'stock': 500, 'plazo': 1, 'cobertura': 7, 'moq': 5, 'multiplo': 4} ... ok
+test_CP10_24 (evidencia_tesis.test_cp10_escenarios.ReposicionEscenariosTest.test_CP10_24)
+CP10-24: {'id': 'CP10-24', 'perfil': 'creciente', 'stock': 500, 'plazo': 7, 'cobertura': 14, 'moq': 25, 'multiplo': 10} ... ok
+test_CP10_25 (evidencia_tesis.test_cp10_escenarios.ReposicionEscenariosTest.test_CP10_25)
+CP10-25: {'id': 'CP10-25', 'perfil': 'intermitente', 'stock': 0, 'plazo': 1, 'cobertura': 7, 'moq': 5, 'multiplo': 4} ... ok
+test_CP10_26 (evidencia_tesis.test_cp10_escenarios.ReposicionEscenariosTest.test_CP10_26)
+CP10-26: {'id': 'CP10-26', 'perfil': 'intermitente', 'stock': 0, 'plazo': 7, 'cobertura': 14, 'moq': 25, 'multiplo': 10} ... ok
+test_CP10_27 (evidencia_tesis.test_cp10_escenarios.ReposicionEscenariosTest.test_CP10_27)
+CP10-27: {'id': 'CP10-27', 'perfil': 'intermitente', 'stock': 5, 'plazo': 1, 'cobertura': 7, 'moq': 5, 'multiplo': 4} ... ok
+test_CP10_28 (evidencia_tesis.test_cp10_escenarios.ReposicionEscenariosTest.test_CP10_28)
+CP10-28: {'id': 'CP10-28', 'perfil': 'intermitente', 'stock': 5, 'plazo': 7, 'cobertura': 14, 'moq': 25, 'multiplo': 10} ... ok
+test_CP10_29 (evidencia_tesis.test_cp10_escenarios.ReposicionEscenariosTest.test_CP10_29)
+CP10-29: {'id': 'CP10-29', 'perfil': 'intermitente', 'stock': 50, 'plazo': 1, 'cobertura': 7, 'moq': 5, 'multiplo': 4} ... ok
+test_CP10_30 (evidencia_tesis.test_cp10_escenarios.ReposicionEscenariosTest.test_CP10_30)
+CP10-30: {'id': 'CP10-30', 'perfil': 'intermitente', 'stock': 50, 'plazo': 7, 'cobertura': 14, 'moq': 25, 'multiplo': 10} ... ok
+test_CP10_31 (evidencia_tesis.test_cp10_escenarios.ReposicionEscenariosTest.test_CP10_31)
+CP10-31: {'id': 'CP10-31', 'perfil': 'intermitente', 'stock': 500, 'plazo': 1, 'cobertura': 7, 'moq': 5, 'multiplo': 4} ... ok
+test_CP10_32 (evidencia_tesis.test_cp10_escenarios.ReposicionEscenariosTest.test_CP10_32)
+CP10-32: {'id': 'CP10-32', 'perfil': 'intermitente', 'stock': 500, 'plazo': 7, 'cobertura': 14, 'moq': 25, 'multiplo': 10} ... ok
+test_CP10_33 (evidencia_tesis.test_cp10_escenarios.ReposicionEscenariosTest.test_CP10_33)
+CP10-33: {'id': 'CP10-33', 'perfil': 'semanal', 'stock': 50, 'plazo': 3, 'cobertura': 7, 'moq': 5, 'multiplo': 4, 'variante': 'sin_demanda'} ... ok
+test_CP10_34 (evidencia_tesis.test_cp10_escenarios.ReposicionEscenariosTest.test_CP10_34)
+CP10-34: {'id': 'CP10-34', 'perfil': 'semanal', 'stock': 50, 'plazo': 3, 'cobertura': 7, 'moq': 5, 'multiplo': 4, 'reserva': 20} ... ok
+test_CP10_35 (evidencia_tesis.test_cp10_escenarios.ReposicionEscenariosTest.test_CP10_35)
+CP10-35: {'id': 'CP10-35', 'perfil': 'semanal', 'stock': 50, 'plazo': 3, 'cobertura': 7, 'moq': 5, 'multiplo': 4, 'vencido': 15} ... ok
+test_CP10_36 (evidencia_tesis.test_cp10_escenarios.ReposicionEscenariosTest.test_CP10_36)
+CP10-36: {'id': 'CP10-36', 'perfil': 'semanal', 'stock': 50, 'plazo': 3, 'cobertura': 7, 'moq': 5, 'multiplo': 4, 'entrada': 30, 'llegada': 1} ... ok
+test_CP10_37 (evidencia_tesis.test_cp10_escenarios.ReposicionEscenariosTest.test_CP10_37)
+CP10-37: {'id': 'CP10-37', 'perfil': 'semanal', 'stock': 50, 'plazo': 3, 'cobertura': 7, 'moq': 5, 'multiplo': 4, 'entrada': 30, 'llegada': 30} ... ok
+test_CP10_38 (evidencia_tesis.test_cp10_escenarios.ReposicionEscenariosTest.test_CP10_38)
+CP10-38: {'id': 'CP10-38', 'perfil': 'semanal', 'stock': 50, 'plazo': 3, 'cobertura': 7, 'moq': 5, 'multiplo': 4, 'entrada': 30, 'llegada': -1} ... ok
+test_CP10_39 (evidencia_tesis.test_cp10_escenarios.ReposicionEscenariosTest.test_CP10_39)
+CP10-39: {'id': 'CP10-39', 'perfil': 'semanal', 'stock': 50, 'plazo': 3, 'cobertura': 7, 'moq': 5, 'multiplo': 4, 'entrada': 30, 'llegada': 10} ... ok
+test_CP10_40 (evidencia_tesis.test_cp10_escenarios.ReposicionEscenariosTest.test_CP10_40)
+CP10-40: {'id': 'CP10-40', 'perfil': 'semanal', 'stock': 50, 'plazo': 3, 'cobertura': 7, 'moq': 5, 'multiplo': 4, 'variante': 'horizonte_insuficiente'} ... ok
 test_cp02_consumo_receta_y_prevencion_duplicado (evidencia_tesis.tests.FlujosTesisTest.test_cp02_consumo_receta_y_prevencion_duplicado) ... ok
 test_cp02_stock_insuficiente_no_deja_consumo_parcial (evidencia_tesis.tests.FlujosTesisTest.test_cp02_stock_insuficiente_no_deja_consumo_parcial) ... ok
 test_cp03_entrada_y_salida_trazables (evidencia_tesis.tests.FlujosTesisTest.test_cp03_entrada_y_salida_trazables) ... ok
@@ -85,17 +164,20 @@ test_cp04_exclusion_y_registro_invalido_no_contaminan_serie (evidencia_tesis.tes
 test_cp09_cambio_futuro_no_altera_pasado (evidencia_tesis.test_casos_integrales.SerieTemporalIntegralTest.test_cp09_cambio_futuro_no_altera_pasado) ... ok
 test_cp10_redondeo_moq_y_multiplo (evidencia_tesis.test_casos_integrales.SerieTemporalIntegralTest.test_cp10_redondeo_moq_y_multiplo) ... ok
 test_cp12_simulacion_usa_demanda_y_costos_iguales (evidencia_tesis.test_casos_integrales.SerieTemporalIntegralTest.test_cp12_simulacion_usa_demanda_y_costos_iguales) ... ok
+test_cp12_balance_y_costo_con_referencia_manual (evidencia_tesis.test_cp12_escenarios.SimulacionAmpliadaTest.test_cp12_balance_y_costo_con_referencia_manual) ... ok
+test_cp12_demanda_nula_no_crea_compras (evidencia_tesis.test_cp12_escenarios.SimulacionAmpliadaTest.test_cp12_demanda_nula_no_crea_compras) ... ok
+test_cp12_rechaza_horizonte_insuficiente (evidencia_tesis.test_cp12_escenarios.SimulacionAmpliadaTest.test_cp12_rechaza_horizonte_insuficiente) ... ok
+test_cp12_seguridad_comun_incrementa_objetivo (evidencia_tesis.test_cp12_escenarios.SimulacionAmpliadaTest.test_cp12_seguridad_comun_incrementa_objetivo) ... ok
 test_cp04_corte_temporal_y_dias_vacios (evidencia_tesis.tests.CalculosTesisTest.test_cp04_corte_temporal_y_dias_vacios) ... ok
 test_cp04_metricas_con_cero (evidencia_tesis.tests.CalculosTesisTest.test_cp04_metricas_con_cero) ... ok
 test_cp04_seleccion_por_rmse_y_mae (evidencia_tesis.tests.CalculosTesisTest.test_cp04_seleccion_por_rmse_y_mae) ... ok
 test_cp05_historial_sintetico_120_dias (evidencia_tesis.tests.CalculosTesisTest.test_cp05_historial_sintetico_120_dias) ... ok
 
 ----------------------------------------------------------------------
-Ran 41 tests in 4.646s
+Ran 85 tests in 3.562s
 
 OK
 Destroying test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')...
-
  OK
 System check identified no issues (0 silenced).
 Productos de prueba creados correctamente.
